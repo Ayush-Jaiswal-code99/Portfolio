@@ -28,6 +28,13 @@ document.addEventListener('DOMContentLoaded', () => {
       "hero-title": "Hi, I'm Ayush Jaiswal",
       "hero-desc": "Full-Stack Developer & Creative Designer crafting high-quality web experiences.",
       "nav-port":"MyPortfolio",
+      "nav-toggle":"Toggle Dark Mode",
+      "welcome":"Welcome to my space",
+      "view":"View My Work",
+      "touch":"Get In Touch",
+      "what":"What Do I Do"
+
+
     },
     hi: {
       "nav-home": "होम",
@@ -37,6 +44,12 @@ document.addEventListener('DOMContentLoaded', () => {
       "hero-title": "नमस्ते, मैं आयुष जायसवाल हूँ",
       "hero-desc": "फुल-स्टैक डेवलपर जो बेहतरीन और आधुनिक वेब अनुभव तैयार करता है।",
       "nav-port":"मेरा पोर्टफ़ोलियो",
+      "nav-toggle":"डार्क मोड चालू/बंद करें",
+      "welcome":"मेरी जगह पर आपका स्वागत है",
+      "view":"मेरा काम देखें",
+      "touch":"संपर्क में रहो",
+      "what":"मैं क्या करता हूँ",
+
     }
   };
 
