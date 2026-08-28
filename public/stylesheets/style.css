@@ -44,6 +44,28 @@ body {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#lang-toggle {
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--primary);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+#lang-toggle:hover {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
 /* Sticky Navigation Bar */
 nav {
   position: sticky;

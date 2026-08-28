@@ -10,14 +10,17 @@
 
     <!-- Navigation Bar -->
     <nav>
-        <div class="logo">MyPortfolio</div>
+        <div class="logo" data-key="nav-port"></div>
         <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/about">About</a></li>
-            <li><a href="/gallery">Gallery</a></li>
-            <li><a href="/contact">Contact</a></li>
+            <li><a href="/" data-key="nav-home"></a></li>
+            <li><a href="/about" data-key="nav-about"></a></li>
+            <li><a href="/gallery" data-key="nav-gallery"></a></li>
+            <li><a href="/contact" data-key="nav-contact"></a></li>
         </ul>
-        <button id="theme-toggle" type="button">Toggle Dark Mode</button>
+        <div class="nav-controls">
+            <button id="lang-toggle" type="button">हिं</button>
+            <button id="theme-toggle" type="button">Toggle Dark Mode</button>
+        </div>
     </nav>
 
     <main>
@@ -25,8 +28,8 @@
         <section id="hero-section">
             <div class="hero-content">
                 <span class="badge">Welcome to my space</span>
-                <h1>Hi, I'm <span class="highlight">Ayush Jaiswal</span></h1>
-                <p>Full-Stack Developer & Creative Designer crafting high-quality web experiences.</p>
+                <h1><span class="highlight" data-key="hero-title"></span></h1>
+                <p data-key="hero-desc"></p>
                 
                 <div class="hero-buttons">
                     <a href="/gallery" class="btn btn-primary">View My Work</a>
