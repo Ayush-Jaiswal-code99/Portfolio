@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Portfolio</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/stylesheets/gallery.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">MyPortfolio</div>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/gallery">Gallery</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" type="button">Toggle Dark Mode</button>
+    </nav>
+
+    <main>
+        <!-- Gallery Hero Section -->
+        <section id="page-hero">
+            <h1>My Creative Gallery</h1>
+            <p>A visual showcase of my recent projects, web applications, and designs.</p>
+        </section>
+
+        <!-- Dynamic Gallery Grid -->
+        <section id="gallery-section">
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Project 1">
+                        <div class="card-overlay">
+                            <span class="category">Web App</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>Modern analytics dashboard with dark mode and chart analytics.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Project 2">
+                        <div class="card-overlay">
+                            <span class="category">Full Stack</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Portfolio Template</h3>
+                        <p>Responsive multi-page portfolio built with Node.js and Express.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Project 3">
+                        <div class="card-overlay">
+                            <span class="category">UI/UX Design</span>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <h3>Finance Tracker API</h3>
+                        <p>RESTful backend API connected with JSON storage engine.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MyPortfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="/javascripts/script.js" defer></script>
+</body>
+</html>
